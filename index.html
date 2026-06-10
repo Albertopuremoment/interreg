@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nautitech — Programme européen Interreg pour l'excellence dans la filière nautique. Réseau transfrontalier France-Italie." />
+  <title>Nautitech — Filière Nautique Transfrontalière</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- COOKIE BANNER (RGPD) -->
+  <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Gestion des cookies">
+    <div class="cookie-content">
+      <p>Ce site utilise des cookies pour améliorer votre expérience. <a href="#" class="cookie-link">En savoir plus</a></p>
+      <div class="cookie-actions">
+        <button class="btn-cookie btn-refuse" onclick="closeCookieBanner()">Refuser</button>
+        <button class="btn-cookie btn-accept" onclick="closeCookieBanner()">Accepter</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SKIP LINK (accessibilité) -->
+  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" role="banner">
+    <div class="header-top">
+      <div class="container">
+        <div class="header-top-inner">
+          <div class="header-logos">
+            <img src="assets/images/logo-interreg.svg" alt="Interreg Marittimo FR-IT Maritime" class="logo-interreg" />
+            <img src="assets/images/logo-nautitech.svg" alt="Nautitech" class="logo-nautitech" />
+          </div>
+          <div class="header-tools">
+            <div class="lang-switcher" role="navigation" aria-label="Sélecteur de langue">
+              <button class="lang-btn active" lang="fr" aria-pressed="true">FR</button>
+              <button class="lang-btn" lang="it" aria-pressed="false">IT</button>
+              <button class="lang-btn" lang="en" aria-pressed="false">EN</button>
+            </div>
+            <button class="search-toggle" aria-label="Rechercher" aria-expanded="false">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="main-nav" role="navigation" aria-label="Navigation principale">
+      <div class="container">
+        <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav-menu">
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+          <span class="burger-line"></span>
+        </button>
+        <ul id="nav-menu" class="nav-menu" role="menubar">
+          <li class="nav-item" role="none">
+            <a href="#" class="nav-link active" role="menuitem">Accueil</a>
+          </li>
+          <li class="nav-item has-dropdown" role="none">
+            <a href="#" class="nav-link" role="menuitem" aria-haspopup="true" aria-expanded="false">Projets &amp; Innovation <span class="arrow" aria-hidden="true">▾</span></a>
+            <ul class="dropdown" role="menu" aria-label="Sous-menu Projets">
+              <li role="none"><a href="#" role="menuitem">Transition écologique</a></li>
+              <li role="none"><a href="#" role="menuitem">Innovation technologique</a></li>
+              <li role="none"><a href="#" role="menuitem">Coopérations transfrontalières</a></li>
+              <li role="none"><a href="#" role="menuitem">Appels à projets</a></li>
+              <li role="none"><a href="#" role="menuitem">Financements & dispositifs</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown" role="none">
+            <a href="#" class="nav-link" role="menuitem" aria-haspopup="true" aria-expanded="false">Réseau / Annuaire <span class="arrow" aria-hidden="true">▾</span></a>
+            <ul class="dropdown" role="menu" aria-label="Sous-menu Réseau">
+              <li role="none"><a href="#" role="menuitem">Annuaire des entreprises</a></li>
+              <li role="none"><a href="#" role="menuitem">Opportunités de partenariat</a></li>
+              <li role="none"><a href="#" role="menuitem">Événements networking</a></li>
+              <li role="none"><a href="#" role="menuitem">Témoignages</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown" role="none">
+            <a href="#" class="nav-link" role="menuitem" aria-haspopup="true" aria-expanded="false">Formation &amp; Emploi <span class="arrow" aria-hidden="true">▾</span></a>
+            <ul class="dropdown" role="menu" aria-label="Sous-menu Formation">
+              <li role="none"><a href="#" role="menuitem">Offres de formation</a></li>
+              <li role="none"><a href="#" role="menuitem">Métiers du secteur</a></li>
+              <li role="none"><a href="#" role="menuitem">Offres d'emploi & stages</a></li>
+              <li role="none"><a href="#" role="menuitem">Centres de formation</a></li>
+            </ul>
+          </li>
+          <li class="nav-item" role="none">
+            <a href="#" class="nav-link" role="menuitem">Observatoire</a>
+          </li>
+          <li class="nav-item has-dropdown" role="none">
+            <a href="#" class="nav-link" role="menuitem" aria-haspopup="true" aria-expanded="false">Espace institutionnel <span class="arrow" aria-hidden="true">▾</span></a>
+            <ul class="dropdown" role="menu" aria-label="Sous-menu Institutionnel">
+              <li role="none"><a href="#" role="menuitem">Le programme Nautitech</a></li>
+              <li role="none"><a href="#" role="menuitem">Partenaires</a></li>
+              <li role="none"><a href="#" role="menuitem">Financements Interreg</a></li>
+              <li role="none"><a href="#" role="menuitem">Presse & médias</a></li>
+            </ul>
+          </li>
+          <li class="nav-item" role="none">
+            <a href="#" class="nav-link" role="menuitem">Actualités</a>
+          </li>
+          <li class="nav-item" role="none">
+            <a href="#contact" class="nav-link btn-nav-cta" role="menuitem">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main id="main-content">
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Présentation du projet Nautitech">
+      <div class="hero-bg">
+        <div class="hero-slide active" style="background-image: url('assets/images/hero-1.jpg')"></div>
+        <div class="hero-slide" style="background-image: url('assets/images/hero-2.jpg')"></div>
+        <div class="hero-slide" style="background-image: url('assets/images/hero-3.jpg')"></div>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Programme Interreg FR-IT Maritime
+        </div>
+        <h1 class="hero-title">L'excellence nautique<br /><em>sans frontières</em></h1>
+        <p class="hero-subtitle">Nautitech fédère les acteurs du nautisme de France, d'Italie et de Corse pour construire ensemble la filière de demain.</p>
+        <div class="hero-actions">
+          <a href="#reseau" class="btn btn-primary btn-lg">Rejoindre le réseau</a>
+          <a href="#projet" class="btn btn-outline btn-lg">Découvrir le projet</a>
+        </div>
+        <div class="hero-stats" aria-label="Chiffres clés">
+          <div class="stat-item">
+            <span class="stat-number">4</span>
+            <span class="stat-label">Territoires</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-number">+200</span>
+            <span class="stat-label">Entreprises</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-number">3</span>
+            <span class="stat-label">Langues</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-number">EU</span>
+            <span class="stat-label">Financé</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <span class="scroll-line"></span>
+        <span class="scroll-text">Découvrir</span>
+      </div>
+      <div class="hero-dots" role="tablist" aria-label="Navigation du diaporama">
+        <button class="hero-dot active" role="tab" aria-selected="true" aria-label="Diapositive 1"></button>
+        <button class="hero-dot" role="tab" aria-selected="false" aria-label="Diapositive 2"></button>
+        <button class="hero-dot" role="tab" aria-selected="false" aria-label="Diapositive 3"></button>
+      </div>
+    </section>
+
+    <!-- PROJET SECTION -->
+    <section class="section section-project" id="projet" aria-labelledby="project-title">
+      <div class="container">
+        <div class="section-grid-2">
+          <div class="project-text">
+            <div class="section-tag">À propos</div>
+            <h2 id="project-title" class="section-title">Un programme européen<br />pour une filière d'excellence</h2>
+            <p class="section-lead">Le projet Nautitech, piloté par Cannes Pays de Lérins, structure une filière nautique transfrontalière en fédérant entreprises, institutions et centres de formation des quatre territoires partenaires.</p>
+            <ul class="feature-list" role="list">
+              <li class="feature-item">
+                <span class="feature-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </span>
+                Cartographie transfrontalière des acteurs du nautisme
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </span>
+                Mise en réseau B2B entre entreprises de 4 pays
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </span>
+                Diffusion des événements et formations nautiques
+              </li>
+              <li class="feature-item">
+                <span class="feature-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </span>
+                Financement par les fonds européens Interreg
+              </li>
+            </ul>
+            <a href="#" class="btn btn-primary">En savoir plus</a>
+          </div>
+          <div class="project-map">
+            <div class="map-container" aria-label="Carte des territoires partenaires">
+              <div class="map-placeholder">
+                <svg viewBox="0 0 400 350" class="map-svg" aria-hidden="true" focusable="false">
+                  <defs>
+                    <radialGradient id="seaGrad" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" style="stop-color:#dbeafe;stop-opacity:1" />
+                      <stop offset="100%" style="stop-color:#bfdbfe;stop-opacity:1" />
+                    </radialGradient>
+                  </defs>
+                  <rect width="400" height="350" fill="url(#seaGrad)" rx="12"/>
+                  <!-- Mer Méditerranée stylisée -->
+                  <path d="M50,80 Q120,60 180,75 Q240,90 290,70 Q340,55 380,80 L380,200 Q340,220 300,210 Q260,200 220,215 Q180,230 150,220 Q110,210 70,225 Q40,235 20,220 L20,100 Z" fill="#93c5fd" opacity="0.5"/>
+                  <!-- Points territoires -->
+                  <circle cx="130" cy="120" r="12" fill="#1d4ed8" opacity="0.9"/>
+                  <text x="130" y="148" text-anchor="middle" fill="#1e3a5f" font-size="11" font-family="Inter" font-weight="600">Cannes</text>
+                  <circle cx="240" cy="105" r="10" fill="#0ea5e9" opacity="0.9"/>
+                  <text x="240" y="130" text-anchor="middle" fill="#1e3a5f" font-size="11" font-family="Inter" font-weight="600">Gênes</text>
+                  <circle cx="175" cy="195" r="10" fill="#6366f1" opacity="0.9"/>
+                  <text x="175" y="220" text-anchor="middle" fill="#1e3a5f" font-size="11" font-family="Inter" font-weight="600">Corse</text>
+                  <circle cx="280" cy="190" r="10" fill="#8b5cf6" opacity="0.9"/>
+                  <text x="280" y="215" text-anchor="middle" fill="#1e3a5f" font-size="11" font-family="Inter" font-weight="600">Sardaigne</text>
+                  <!-- Lignes de connexion -->
+                  <line x1="130" y1="120" x2="240" y2="105" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="5,4" opacity="0.6"/>
+                  <line x1="130" y1="120" x2="175" y2="195" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="5,4" opacity="0.6"/>
+                  <line x1="130" y1="120" x2="280" y2="190" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="5,4" opacity="0.6"/>
+                  <line x1="240" y1="105" x2="280" y2="190" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="5,4" opacity="0.6"/>
+                </svg>
+                <div class="map-legend" aria-label="Légende de la carte">
+                  <span class="legend-item"><span class="legend-dot" style="background:#1d4ed8"></span>Cannes Pays de Lérins</span>
+                  <span class="legend-item"><span class="legend-dot" style="background:#0ea5e9"></span>Université de Gênes</span>
+                  <span class="legend-item"><span class="legend-dot" style="background:#6366f1"></span>Chambre des Métiers de Corse</span>
+                  <span class="legend-item"><span class="legend-dot" style="background:#8b5cf6"></span>Province de Nuoro</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTIONS CLÉS -->
+    <section class="section section-cards bg-light" aria-labelledby="cards-title">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag">Explorer</div>
+          <h2 id="cards-title" class="section-title">Ce que Nautitech vous offre</h2>
+          <p class="section-desc">Quatre piliers pour structurer, valoriser et développer la filière nautique à l'échelle transfrontalière.</p>
+        </div>
+        <div class="cards-grid" role="list">
+
+          <article class="card card-feature" role="listitem">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="card-title">Réseau & Annuaire B2B</h3>
+            <p class="card-text">Identifiez et connectez-vous avec les entreprises du secteur nautique sur 4 territoires. Filtres par localisation et activité.</p>
+            <a href="#" class="card-link">Accéder à l'annuaire <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="card card-feature card-accent" role="listitem">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3 class="card-title">Projets & Innovation</h3>
+            <p class="card-text">Découvrez les projets en cours : transition écologique, innovation technologique, coopérations et appels à financement.</p>
+            <a href="#" class="card-link">Voir les projets <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="card card-feature" role="listitem">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <h3 class="card-title">Formation & Emploi</h3>
+            <p class="card-text">Offres de formation initiale et continue, métiers du nautisme, offres d'emploi et de stage dans la filière.</p>
+            <a href="#" class="card-link">Explorer les offres <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="card card-feature" role="listitem">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3 class="card-title">Observatoire des données</h3>
+            <p class="card-text">Données sectorielles, cartographie interactive de la filière nautique méditerranéenne et indicateurs clés.</p>
+            <a href="#" class="card-link">Consulter les données <span aria-hidden="true">→</span></a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ANNUAIRE APERÇU -->
+    <section class="section section-directory" id="reseau" aria-labelledby="directory-title">
+      <div class="container">
+        <div class="directory-header">
+          <div>
+            <div class="section-tag">Annuaire</div>
+            <h2 id="directory-title" class="section-title">Rejoignez le réseau Nautitech</h2>
+            <p class="section-desc">+200 entreprises et acteurs du nautisme référencés sur 4 territoires transfrontaliers.</p>
+          </div>
+          <a href="#" class="btn btn-primary">Voir tout l'annuaire</a>
+        </div>
+
+        <div class="directory-filters" role="search" aria-label="Filtres de l'annuaire">
+          <div class="search-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" placeholder="Rechercher une entreprise..." aria-label="Rechercher une entreprise" />
+          </div>
+          <select aria-label="Filtrer par territoire">
+            <option value="">Tous les territoires</option>
+            <option>Cannes Pays de Lérins</option>
+            <option>Gênes</option>
+            <option>Corse</option>
+            <option>Sardaigne (Nuoro)</option>
+          </select>
+          <select aria-label="Filtrer par secteur">
+            <option value="">Tous les secteurs</option>
+            <option>Construction navale</option>
+            <option>Équipements & accastillage</option>
+            <option>Services nautiques</option>
+            <option>Formation</option>
+            <option>Innovation & tech</option>
+          </select>
+        </div>
+
+        <div class="company-grid" role="list">
+          <article class="company-card" role="listitem">
+            <div class="company-logo" aria-hidden="true">
+              <div class="logo-placeholder">MN</div>
+            </div>
+            <div class="company-info">
+              <h3 class="company-name">Marina Nautica SRL</h3>
+              <p class="company-sector">Construction navale</p>
+              <p class="company-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Gênes, Italie
+              </p>
+            </div>
+            <span class="company-tag">Construction navale</span>
+          </article>
+          <article class="company-card" role="listitem">
+            <div class="company-logo" aria-hidden="true">
+              <div class="logo-placeholder" style="background:#0ea5e9">VL</div>
+            </div>
+            <div class="company-info">
+              <h3 class="company-name">Voilerie du Levant</h3>
+              <p class="company-sector">Équipements</p>
+              <p class="company-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Cannes, France
+              </p>
+            </div>
+            <span class="company-tag">Équipements</span>
+          </article>
+          <article class="company-card" role="listitem">
+            <div class="company-logo" aria-hidden="true">
+              <div class="logo-placeholder" style="background:#6366f1">CC</div>
+            </div>
+            <div class="company-info">
+              <h3 class="company-name">Corsica Chantier</h3>
+              <p class="company-sector">Services nautiques</p>
+              <p class="company-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Ajaccio, Corse
+              </p>
+            </div>
+            <span class="company-tag">Services</span>
+          </article>
+          <article class="company-card" role="listitem">
+            <div class="company-logo" aria-hidden="true">
+              <div class="logo-placeholder" style="background:#8b5cf6">SM</div>
+            </div>
+            <div class="company-info">
+              <h3 class="company-name">Sardinia Marine Tech</h3>
+              <p class="company-sector">Innovation & tech</p>
+              <p class="company-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Nuoro, Sardaigne
+              </p>
+            </div>
+            <span class="company-tag">Innovation</span>
+          </article>
+        </div>
+
+        <div class="join-cta" role="complementary" aria-label="Invitation à rejoindre le réseau">
+          <div class="join-cta-inner">
+            <div class="join-text">
+              <h3>Votre entreprise n'est pas encore référencée ?</h3>
+              <p>Rejoignez le réseau Nautitech et bénéficiez d'une visibilité transfrontalière.</p>
+            </div>
+            <a href="#contact" class="btn btn-white">Nous rejoindre</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTUALITÉS -->
+    <section class="section section-news bg-light" aria-labelledby="news-title">
+      <div class="container">
+        <div class="section-header-flex">
+          <div>
+            <div class="section-tag">Actualités</div>
+            <h2 id="news-title" class="section-title">Dernières nouvelles</h2>
+          </div>
+          <a href="#" class="btn btn-outline">Toutes les actualités</a>
+        </div>
+        <div class="news-grid" role="list">
+          <article class="news-card news-card-featured" role="listitem">
+            <div class="news-img-wrap">
+              <div class="news-img-placeholder" aria-hidden="true"></div>
+              <span class="news-category">Événement</span>
+            </div>
+            <div class="news-body">
+              <time class="news-date" datetime="2026-05-15">15 mai 2026</time>
+              <h3 class="news-title-card"><a href="#">Forum Nautitech 2026 : 200 acteurs réunis à Cannes pour l'avenir de la filière</a></h3>
+              <p class="news-excerpt">Le premier forum transfrontalier Nautitech a réuni plus de 200 professionnels du nautisme à Cannes, avec des ateliers sur la transition écologique et l'innovation technologique...</p>
+              <a href="#" class="news-readmore">Lire la suite <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <div class="news-secondary" role="list">
+            <article class="news-card-mini" role="listitem">
+              <div class="news-mini-img" aria-hidden="true"></div>
+              <div class="news-mini-body">
+                <span class="news-category news-category-sm">Formation</span>
+                <time class="news-date" datetime="2026-04-28">28 avril 2026</time>
+                <h3 class="news-title-mini"><a href="#">Nouveau programme de formation aux métiers de la plaisance — Inscriptions ouvertes</a></h3>
+              </div>
+            </article>
+            <article class="news-card-mini" role="listitem">
+              <div class="news-mini-img" style="background:#e0f2fe" aria-hidden="true"></div>
+              <div class="news-mini-body">
+                <span class="news-category news-category-sm">Innovation</span>
+                <time class="news-date" datetime="2026-04-10">10 avril 2026</time>
+                <h3 class="news-title-mini"><a href="#">Lancement de l'appel à projets Nautitech Innovation 2026</a></h3>
+              </div>
+            </article>
+            <article class="news-card-mini" role="listitem">
+              <div class="news-mini-img" style="background:#fce7f3" aria-hidden="true"></div>
+              <div class="news-mini-body">
+                <span class="news-category news-category-sm">Partenariat</span>
+                <time class="news-date" datetime="2026-03-22">22 mars 2026</time>
+                <h3 class="news-title-mini"><a href="#">Signature de la convention de coopération avec l'Université de Gênes</a></h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARTENAIRES -->
+    <section class="section section-partners" aria-labelledby="partners-title">
+      <div class="container">
+        <h2 id="partners-title" class="partners-title text-center">Nos partenaires</h2>
+        <div class="partners-logos" role="list" aria-label="Logos des partenaires">
+          <div class="partner-logo" role="listitem">
+            <div class="partner-logo-placeholder" aria-label="Interreg Marittimo">
+              <span>Interreg</span>
+              <small>Marittimo</small>
+            </div>
+          </div>
+          <div class="partner-logo" role="listitem">
+            <div class="partner-logo-placeholder" aria-label="Cannes Pays de Lérins">
+              <span>Cannes</span>
+              <small>Pays de Lérins</small>
+            </div>
+          </div>
+          <div class="partner-logo" role="listitem">
+            <div class="partner-logo-placeholder" aria-label="Università di Genova">
+              <span>Università</span>
+              <small>di Genova</small>
+            </div>
+          </div>
+          <div class="partner-logo" role="listitem">
+            <div class="partner-logo-placeholder" aria-label="Chambre des Métiers de Corse">
+              <span>CMA</span>
+              <small>Corse</small>
+            </div>
+          </div>
+          <div class="partner-logo" role="listitem">
+            <div class="partner-logo-placeholder" aria-label="Province de Nuoro — Sardaigne">
+              <span>Province</span>
+              <small>de Nuoro</small>
+            </div>
+          </div>
+          <div class="partner-logo" role="listitem">
+            <div class="partner-logo-placeholder" aria-label="Union Européenne — FEDER">
+              <span>Union</span>
+              <small>Européenne</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / CTA FINAL -->
+    <section class="section section-contact bg-dark" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-text">
+            <div class="section-tag section-tag-light">Contact</div>
+            <h2 id="contact-title" class="section-title text-white">Une question ? Rejoignez-nous.</h2>
+            <p class="contact-lead">Que vous soyez une entreprise, un institutionnel ou un centre de formation, Nautitech est votre portail vers la coopération transfrontalière.</p>
+            <div class="contact-info" role="list">
+              <div class="contact-info-item" role="listitem">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <a href="mailto:severine.marchal@cannespaysdelerins.fr">severine.marchal@cannespaysdelerins.fr</a>
+              </div>
+              <div class="contact-info-item" role="listitem">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Cannes Pays de Lérins, France
+              </div>
+            </div>
+          </div>
+          <div class="contact-form-wrap">
+            <form class="contact-form" action="#" method="post" aria-label="Formulaire de contact Nautitech" novalidate>
+              <div class="form-group">
+                <label for="contact-name">Nom complet <span aria-hidden="true">*</span></label>
+                <input type="text" id="contact-name" name="name" required autocomplete="name" placeholder="Votre nom" />
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Adresse e-mail <span aria-hidden="true">*</span></label>
+                <input type="email" id="contact-email" name="email" required autocomplete="email" placeholder="votre@email.com" />
+              </div>
+              <div class="form-group">
+                <label for="contact-subject">Objet</label>
+                <select id="contact-subject" name="subject">
+                  <option value="">Choisir un objet...</option>
+                  <option value="adhesion">Adhésion au réseau</option>
+                  <option value="partenariat">Opportunité de partenariat</option>
+                  <option value="formation">Formation & emploi</option>
+                  <option value="presse">Presse & médias</option>
+                  <option value="autre">Autre demande</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+                <textarea id="contact-message" name="message" rows="4" required placeholder="Votre message..."></textarea>
+              </div>
+              <div class="form-group form-check">
+                <input type="checkbox" id="rgpd-consent" name="rgpd" required />
+                <label for="rgpd-consent">J'accepte que mes données soient traitées conformément à la <a href="#">politique de confidentialité</a>. <span aria-hidden="true">*</span></label>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">Envoyer le message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <p class="footer-tagline">Programme européen pour la filière nautique transfrontalière.</p>
+            <p class="footer-eu">
+              <svg width="24" height="16" viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" fill="#003399" rx="2"/><text x="12" y="12" text-anchor="middle" fill="#FFDD00" font-size="10">EU</text></svg>
+              Cofinancé par l'Union Européenne — Fonds FEDER
+            </p>
+          </div>
+          <nav class="footer-nav" aria-label="Navigation secondaire">
+            <h3 class="footer-nav-title">Navigation</h3>
+            <ul>
+              <li><a href="#">Projets & Innovation</a></li>
+              <li><a href="#">Réseau / Annuaire</a></li>
+              <li><a href="#">Formation & Emploi</a></li>
+              <li><a href="#">Observatoire</a></li>
+              <li><a href="#">Actualités</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-nav" aria-label="Informations">
+            <h3 class="footer-nav-title">Informations</h3>
+            <ul>
+              <li><a href="#">Espace institutionnel</a></li>
+              <li><a href="#">Partenaires</a></li>
+              <li><a href="#">Mentions légales</a></li>
+              <li><a href="#">Politique de confidentialité</a></li>
+              <li><a href="#">Accessibilité (RGAA)</a></li>
+            </ul>
+          </nav>
+          <div class="footer-lang">
+            <h3 class="footer-nav-title">Langue / Language</h3>
+            <div class="footer-lang-btns">
+              <a href="#" lang="fr" aria-current="true" class="footer-lang-btn active">Français</a>
+              <a href="#" lang="it" class="footer-lang-btn">Italiano</a>
+              <a href="#" lang="en" class="footer-lang-btn">English</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Nautitech — Cannes Pays de Lérins. Tous droits réservés.</p>
+        <p class="footer-credits">Projet cofinancé par le programme Interreg VI-A Italia-Francia Marittimo 2021-2027</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
